@@ -1,0 +1,346 @@
+/* ==========================
+   FROMTAMFEEL CYBERPUNK UI
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron',sans-serif;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:#03060d;
+    color:#fff;
+}
+
+#bgvideo{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-3;
+}
+
+#particlesCanvas{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:0;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.25);
+    z-index:-1;
+}
+
+
+
+
+@keyframes moveParticle{
+
+from{
+transform:translateY(0px);
+}
+
+to{
+transform:translateY(-300px);
+}
+
+}
+
+.container{
+
+    position:relative;
+    z-index:2;
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:15px 25px;
+
+    transform:scale(.88);
+    transform-origin:top center;
+
+}
+
+header{
+
+text-align:center;
+margin-bottom:35px;
+
+}
+
+.logo{
+
+width:190px;
+margin-bottom:15px;
+filter:drop-shadow(0 0 20px #858585);
+
+}
+
+header h1{
+
+font-size:58px;
+
+font-weight:900;
+
+letter-spacing:8px;
+
+color:#00346e;
+
+text-shadow:
+0 0 40px #292929,
+0 0 70px #000000;
+
+}
+
+header p{
+
+margin-top:10px;
+
+font-size:18px;
+
+letter-spacing:8px;
+
+color:white;
+
+}
+
+.lineup{
+
+width:1380px;
+max-width:95vw;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+padding:25px;
+
+gap:22px;
+
+background:rgba(0,0,0,.25);
+
+border:2px solid #000000;
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+box-shadow:
+0 0 20px #474747,
+0 0 60px rgba(0, 68, 255, 0.35);
+
+}
+
+.column{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.player{
+
+height:58px;
+
+display:flex;
+
+align-items:center;
+
+padding:0 25px;
+
+background:rgba(255,255,255,.04);
+
+border:2px solid rgba(36, 62, 148, 0.65);
+
+clip-path:polygon(
+0 0,
+97% 0,
+100% 50%,
+97% 100%,
+0 100%
+);
+
+transition:.35s;
+
+opacity:0;
+
+transform:translateX(-50px);
+
+animation:show .7s forwards;
+
+}
+
+.player:nth-child(1){animation-delay:.1s;}
+.player:nth-child(2){animation-delay:.2s;}
+.player:nth-child(3){animation-delay:.3s;}
+.player:nth-child(4){animation-delay:.4s;}
+.player:nth-child(5){animation-delay:.5s;}
+.player:nth-child(6){animation-delay:.6s;}
+.player:nth-child(7){animation-delay:.7s;}
+.player:nth-child(8){animation-delay:.8s;}
+
+.player:hover{
+
+transform:translateX(10px) scale(1.02);
+
+background:#00d9ff22;
+
+box-shadow:
+0 0 20px #ffffff,
+0 0 40px #ffffff;
+
+}
+
+.number{
+
+font-size:22px;
+
+font-weight:800;
+
+width:55px;
+
+color:#727272;
+
+text-shadow:0 0 15px #000000;
+
+}
+
+.player span:last-child{
+
+font-size:18px;
+
+letter-spacing:1px;
+
+font-weight:600;
+
+}
+
+.music{
+
+margin-top:35px;
+
+}
+
+#musicButton{
+
+width:250px;
+
+height:55px;
+
+border:none;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:700;
+
+color:#666666;
+
+background:#08141d;
+
+border:2px solid #474747;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+#musicButton:hover{
+
+background:#ffffff;
+
+color:#000;
+
+box-shadow:0 0 25px #000000;
+
+}
+
+@keyframes show{
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@media(max-width:1200px){
+
+.lineup{
+
+grid-template-columns:1fr;
+
+width:95%;
+
+}
+
+header h1{
+
+font-size:46px;
+
+}
+
+.player{
+
+height:65px;
+
+}
+
+.player span:last-child{
+
+font-size:18px;
+
+}
+
+}
+
+.volume-control{
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+gap:12px;
+
+margin-top:18px;
+
+}
+
+.volume-control i{
+
+font-size:22px;
+color:#00d9ff;
+
+}
+
+#volume{
+
+width:260px;
+cursor:pointer;
+
+}
+

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FROMTAMFEEL | Official Line Up</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <video autoplay muted loop id="bgvideo">
+        <source src="./assets/bg.mp4" type="video/mp4">
+    </video>
+    
+    <canvas id="particlesCanvas"></canvas>
+    
+    <div class="overlay"></div>
+
+
+<div class="container">
+
+    <header>
+
+        <img src="assets/logo.png" class="logo">
+
+        <h1>FROMTAMFEEL</h1>
+
+        <p>OFFICIAL LINE UP</p>
+
+    </header>
+
+    <section class="lineup">
+
+        <div class="column">
+
+            <div class="player">
+                <span class="number">01</span>
+                <span>Jesus Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">02</span>
+                <span>Txnn Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">03</span>
+                <span>Kxken Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">04</span>
+                <span>Arthur Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">05</span>
+                <span>Pluem Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">06</span>
+                <span>Liam Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">07</span>
+                <span>Yoru Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">08</span>
+                <span>Cheewa Fromtamfeel</span>
+            </div>
+
+        </div>
+
+        <div class="column">
+
+            <div class="player">
+                <span class="number">09</span>
+                <span>Mxlia Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">10</span>
+                <span>Samuel Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">11</span>
+                <span>Fixx Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">12</span>
+                <span>Renny Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">13</span>
+                <span>Zeeno Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">14</span>
+                <span>Olaf Fromtamfeel</span>
+            </div>
+
+            <div class="player">
+                <span class="number">15</span>
+                <span>John Fromtamfeel</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="music">
+
+        <button id="musicButton">
+            <i class="fa-solid fa-play"></i>
+            PLAY MUSIC
+        </button>
+    
+        <div class="volume-control">
+            <i class="fa-solid fa-volume-low"></i>
+    
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.20">
+    
+        </div>
+    
+    </div>
+
+<audio id="music" loop>
+
+<source src="assets/music.mp3" type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
